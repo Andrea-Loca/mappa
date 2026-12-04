@@ -68,7 +68,7 @@ select {
 
 /* Regola in style.css: commenta o decommenta display per mostrare/nascondere gli snodi */
 #layer-snodi {
-/* display: none; */
+ display: none; 
 }
 
 /* Stile per la linea del percorso dinamico (Serpentina in movimento) */

@@ -83,10 +83,14 @@ function disegnaPercorsoAnimato(nodi) {
 
     gDinamico.appendChild(polyline);
 
-    // Inseriamo il percorso dinamico esattamente prima del layer edifici
-    const layerEdifici = svgRoot.querySelector("#layer-edifici");
-    if (layerEdifici) {
-      svgRoot.insertBefore(gDinamico, layerEdifici);
+    // Trova il livello degli edifici (o risale al contenitore partendo dal primo edificio)
+    const primoEdificio = svgRoot.querySelector("#edificio-uffici");
+    const targetLayer = svgRoot.querySelector("#layer-edifici") || (primoEdificio ? primoEdificio.closest("g") : null);
+
+    if (targetLayer && targetLayer.parentNode === svgRoot) {
+      svgRoot.insertBefore(gDinamico, targetLayer);
+    } else if (primoEdificio) {
+      primoEdificio.parentNode.insertBefore(gDinamico, primoEdificio);
     } else {
       svgRoot.appendChild(gDinamico);
     }
