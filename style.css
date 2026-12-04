@@ -65,3 +65,8 @@ select {
   stroke: #450a0a;
   stroke-width: 4px;
 }
+
+/* Regola in style.css: commenta o decommenta display per mostrare/nascondere gli snodi */
+#layer-snodi {
+/* display: none; */
+}
