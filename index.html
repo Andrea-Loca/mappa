@@ -1,18 +1,22 @@
 <!DOCTYPE html>
 <html lang="it">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mappa Campus Interattiva - Lezione 2</title>
   <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#0284c7">
+  <link rel="manifest" href="./manifest.webmanifest">
 </head>
+
 <body>
 
   <h1>🗺️ Mappa del Campus Interattiva</h1>
   <h1>🗺️ Calcolo Percorso Campus</h1>
 
   <div class="controls">
-   <select id="select-da" onchange="aggiornaEvidenziazione()">
+    <select id="select-da" onchange="aggiornaEvidenziazione()">
       <option value="">-- Partenza --</option>
     </select>
 
@@ -28,4 +32,5 @@
   <script src="dijkstra.js"></script>
 
 </body>
+
 </html>
